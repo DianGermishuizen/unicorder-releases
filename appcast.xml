@@ -4,6 +4,44 @@
         <title>Unicorder</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Mon, 23 Nov 2026 11:55:12 +0200</pubDate>
+            <sparkle:version>892</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### Recording
+- While you record, a strip at the top of the Record page shows whether everything is
+  working: your microphone, the other people in the call, saving, disk space, the live
+  transcript and video. Open it to see each one, with a fix where there is one.
+- If something goes wrong, the floating controls and the notch show it, and Unicorder sends a
+  notification when it is behind other windows. Turn the notification off in Settings →
+  Recording.
+- Mark a recording as Everyone's in the Room (File menu, or from the strip) so Unicorder
+  doesn't warn that no sound is coming from the call.
+- The floating controls stay on screen when Unicorder's own window is in front.
+
+### Transcription
+- Pick the languages spoken in a meeting while you record it, with the new Languages button
+  beside Keep on This Mac. The transcript after you stop uses them, so there is no need to
+  transcribe again.
+- Languages are now pills you click to choose, on a meeting, on the Record page and on a
+  project.
+
+### Meetings
+- Steps such as Vocabulary applied stay listed on the meeting page once they are done,
+  after a relaunch too.
+
+]]></description>
+            <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder-0.1.0-892.dmg" length="130867986" type="application/octet-stream" sparkle:edSignature="pbFjlko7TnWmKhCwRpP8Z8gAY+uOKctgokxEnq48tNzy4nxZbnojrit8aq4ZYf5A5pJEvNTDLhB2n7p0KBYzCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder892-871.delta" sparkle:deltaFrom="871" length="6066134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jmFCCZpszlSh8HUVnGRAlSKVpZ7M3QIcE7vfQWAUtzeP+zKngi8YWNZYBoHNyWt2wbUXkiuQ3bRt0QXVHg0DBg=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder892-859.delta" sparkle:deltaFrom="859" length="6694942" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qPUmbAPYObvLpUBEBT+ehRCu0MUklQyunPom+dbNqlRTMljBW4lmYYtzRVVNNSVd3CcHSLCl3APfY/eVmvkfDQ=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder892-841.delta" sparkle:deltaFrom="841" length="8335914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Y0Hm9OE9loQlsXtweOEf7eFT10t7slJOYZJguYs6SF0rbsomIxVVTm0J3FVMBhkOFRHCP0FVdIw7F0A5bi2kDA=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder892-787.delta" sparkle:deltaFrom="787" length="9264402" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+rbkhOq860eQFO1YlWchxOY4xiWKlh0ohuY1MXlfWvE40m9aZ4We7DWU2PTVR6zFSJ7ds89CxK4T6TWqYN2GBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Thu, 19 Nov 2026 12:06:08 +0200</pubDate>
             <sparkle:version>871</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
