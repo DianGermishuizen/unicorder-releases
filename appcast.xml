@@ -4,6 +4,55 @@
         <title>Unicorder</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Wed, 25 Nov 2026 20:39:11 +0200</pubDate>
+            <sparkle:version>906</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### Recording
+- If a phone call takes your Bluetooth headphones while you record, Unicorder stops trying
+  to grab them back every second. The Record page says they're in use elsewhere, and
+  Unicorder picks them up again as soon as the call ends. With the backup microphone on, it
+  covers the gap.
+
+### Meetings
+- Every meeting page now has a Calendar Event section. With no event it offers Link Calendar
+  Event, and unlinking no longer makes the section disappear.
+- Change Calendar Event, in the section's ••• menu, links a different event in one step.
+- Outlook calendars now show all of a busy day's events, not just the first 10.
+- With Apple Intelligence on macOS 26, each slide in the transcript says in one sentence what
+  it shows. Rest the pointer on it to read the whole sentence under the picture.
+
+### Playback
+- A new button beside the sound control picks what you hear: both sides together, you in one
+  ear and the others in the other, only you, or only the others.
+
+### Notes
+- Bold, italic and the other text styles now work on a selection over several lines: each
+  line gets its own markers.
+- A meeting's summary always opens ready to read, not in edit mode.
+
+### Graph
+- Show companies in the graph: one dot per company in people's Company field, joined to its
+  people. Turn it on in the graph's filter.
+
+### Updates and settings
+- Updates aren't checked or downloaded on a phone hotspot or in Low Data Mode. They wait for
+  your next ordinary network; Check for Updates still works anywhere.
+- The Settings window can be made as large as your screen.
+
+]]></description>
+            <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder-0.1.0-906.dmg" length="130973771" type="application/octet-stream" sparkle:edSignature="WczRAeZRrXglBnTgyvKDzMGXpBhHv46szaItKW1zNWqAj1tlyHWmlIiGxtUxYKD6nG/tOWKEN8xZfHqQO76FDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder906-892.delta" sparkle:deltaFrom="892" length="5955114" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hbNpJ2/yL1zPecJu/GXaup8mpPoOPaE8yoGyN2pX6C0rLwFKvW84gZxglPPaRX9WVqsL/5NTRajDCTljp5e1Cg=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder906-871.delta" sparkle:deltaFrom="871" length="6805558" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fz7FyDEm7Ay0iIHaYPHfjkQimAkbx0TEYNce5ThxqCrtToMtnsctDDc7/AgdMHGRHFcNzG4cH3papHcaaxqNDA=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder906-859.delta" sparkle:deltaFrom="859" length="7325858" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="j0uv7Cqa1YgJQ+rF71FZZSt+dIHvm2q5WlNnpF7Ygibx6mDWCr4zT7YOs0TIP7Rtu4woJ90hS7Eu7MghpBGmBA=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder906-841.delta" sparkle:deltaFrom="841" length="8799722" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WdfMv4hw3dLTgHzM28eXqat0m0+q4MmKsYMRhnTvcvvs5EjzKM1m/yj03MUuYhXg4Z2ZvGsGcyEV6lO/f2ZIAw=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder906-787.delta" sparkle:deltaFrom="787" length="9673726" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lpZ6spEWuKnXyDUEMrmxDdSyoXLwrS1ToG+156H3Wjew1YGS/mpuuLhLIbNFlu/b6eXxnd86LGGCOlI/guf3BA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Mon, 23 Nov 2026 11:55:12 +0200</pubDate>
             <sparkle:version>892</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
