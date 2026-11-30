@@ -4,6 +4,40 @@
         <title>Unicorder</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Mon, 30 Nov 2026 18:08:30 +0200</pubDate>
+            <sparkle:version>914</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### Recording
+- Before you record, the Record page shows the microphone you picked in the toolbar, not
+  the system default.
+- A new setting in Microphone → Advanced uses the backup microphone for every dropout
+  automatically, before transcription, so you don't have to swap it in afterwards. Undo
+  works the same as Use Backup Microphone.
+
+### Transcription
+- Vocabulary boosting no longer puts in the names of people who weren't in the meeting. It
+  boosts only your vocabulary, the meeting's invitees and project, and people from the same
+  project's meetings, and only changes words that sound much like the name.
+- Every word the vocabulary changed is marked in the transcript, keeps what was heard, says
+  why on hover, and can be reverted.
+
+### Meetings
+- The meeting page scrolls smoothly, and hover buttons wait until the scrolling stops.
+
+]]></description>
+            <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder-0.1.0-914.dmg" length="131097304" type="application/octet-stream" sparkle:edSignature="lG8CA5OQfbux3qVRLdPM3D/vnctiABq4qRkpfJhaLDfwZOJUaHwcT0neLUIjEkOMc6H73lmoxN/Q3LRMSo8qCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder914-906.delta" sparkle:deltaFrom="906" length="5914906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QbG84vGLNrszkGG63QR64ekb52PmX9IgQl8gDgMhezZQooBa3YN3O7FHJyFITdHbstN+VPgFPJ6DgaiyT418AQ=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder914-892.delta" sparkle:deltaFrom="892" length="6759614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HQTbY2ZBNEQM6fqurUr9N/zbXLJ2T+fua0Q/OvdOsyLlY3Gk3p2IspEO/BUmDwMbXS0PGJBA20MzQiuKhuT4BA=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder914-871.delta" sparkle:deltaFrom="871" length="7328822" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nWUsZNKVB6U6yul7R72YDnHZ1z352YtHgMqV3Ga3rw+rJVRw9BDk2qv7kCx6Xu0y6vV0zB6aKNpQysW3fsC2Cw=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder914-859.delta" sparkle:deltaFrom="859" length="7809326" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GI/dmapCFL24BiyJhiLGqDjqPak/g120G7eiF+ZoDMjbnjSwNCYOGK7bkFUMUV/ubkiTX3JQxM3ylnZktYOjAg=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder914-841.delta" sparkle:deltaFrom="841" length="9101086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Ww3KPekqKL0ZzMFVwh1Pb3Xx5fRN0H9mM7VsvhGL4O5+oQ00oJigPsX5RarEUw9d2J5md46EgZo2TEid2m+ICg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Wed, 25 Nov 2026 20:39:11 +0200</pubDate>
             <sparkle:version>906</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
