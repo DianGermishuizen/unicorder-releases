@@ -4,29 +4,60 @@
         <title>Unicorder</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Wed, 09 Dec 2026 16:37:16 +0200</pubDate>
+            <sparkle:version>938</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### Graph
+- A mouse wheel now zooms the graph towards the pointer. Two-finger scrolling on a trackpad
+  or Magic Mouse pans it.
+- Leave Me Out, in the graph's filter, hides you and your links. It works once someone is
+  marked This Is Me.
+
+### People
+- A person's page has Role and Mobile in its Details card. The role shows beside the company,
+  and a saved mobile number gets a call button. Link to Contact fills both in when they're
+  empty.
+
+### Meetings
+- The conversation view puts your lines on the right whenever they're under your name, so
+  in-person meetings and reassigned lines land on the correct side.
+
+### Insights
+- Insights opens on the period set in the Meetings list's date chip from the first moment,
+  and loads its figures once instead of twice.
+
+### Look and feel
+- Export and Free Up Space in the meeting toolbar, and Mark while recording, have more room
+  at their sides.
+
+### Fixes
+- Unicorder no longer hangs at launch, with no window, when iCloud has moved the storage
+  folder's files off your Mac.
+- When Unicorder recovers a recording after a crash, it keeps any audio it couldn't repair
+  instead of deleting it.
+- Pages shown inside Unicorder can no longer ask for your camera or microphone.
+- A licence you removed stays removed.
+- If the chosen summary service isn't one Unicorder knows, it uses an on-device model.
+- Send Feedback writes to info@unicorder.app.
+
+]]></description>
+            <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder-0.1.0-938.dmg" length="131158896" type="application/octet-stream" sparkle:edSignature="CZqUwc4kX42hCYVUrycePuZUJDHCoSihr+sxrilraR6sRlRwH1qWVRUYI90QwjS8NetSPGJwavfNDS9cDhn0AA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder938-914.delta" sparkle:deltaFrom="914" length="5932246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v1WMw2R4z4G5ntOjuMicSR4GgqYSgcknUUI1IFX4lVFQCQUW8ruiDd+zsEGPu/9kMj6J8LMt0UXNGIluKyNoBQ=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder938-906.delta" sparkle:deltaFrom="906" length="6672858" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3wIlzIJV3IW+wIYiUqOf53kJ6i0XC+WlcH/HrCxRfFv+Rg+uIYqOlCOI76Lg34ruVn4NHrYIJ9cL3i6h2jKqDA=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder938-892.delta" sparkle:deltaFrom="892" length="7296626" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IT5eikhikrwHYk0PDEWJRJmsL3HJigESfcGNa4APg1Jx7FVeNr/BDpoVDYuQUw6TUa3IKb1J8gUWYe3VDVb5Cw=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder938-871.delta" sparkle:deltaFrom="871" length="7811722" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wviMoHoW1FM8FkFmG3ICtbx6BqXIlYnDcsoS5girtTEndLs2exGF3KATTmXE39BUbAP6VGJoSVYw/OKeF8q9DA=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder938-859.delta" sparkle:deltaFrom="859" length="8230162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sj4pngSYaaSGLzvIMq4f7k31/jgzZ+xnkH6c3MPWy+HVFJbqxHHGHee0HJ41a3xDXOCUg1WhrDRacMAKxXXqAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Mon, 30 Nov 2026 18:08:30 +0200</pubDate>
             <sparkle:version>914</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[
-### Recording
-- Before you record, the Record page shows the microphone you picked in the toolbar, not
-  the system default.
-- A new setting in Microphone → Advanced uses the backup microphone for every dropout
-  automatically, before transcription, so you don't have to swap it in afterwards. Undo
-  works the same as Use Backup Microphone.
-
-### Transcription
-- Vocabulary boosting no longer puts in the names of people who weren't in the meeting. It
-  boosts only your vocabulary, the meeting's invitees and project, and people from the same
-  project's meetings, and only changes words that sound much like the name.
-- Every word the vocabulary changed is marked in the transcript, keeps what was heard, says
-  why on hover, and can be reverted.
-
-### Meetings
-- The meeting page scrolls smoothly, and hover buttons wait until the scrolling stops.
-
-]]></description>
             <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder-0.1.0-914.dmg" length="131097304" type="application/octet-stream" sparkle:edSignature="lG8CA5OQfbux3qVRLdPM3D/vnctiABq4qRkpfJhaLDfwZOJUaHwcT0neLUIjEkOMc6H73lmoxN/Q3LRMSo8qCQ=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder914-906.delta" sparkle:deltaFrom="906" length="5914906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QbG84vGLNrszkGG63QR64ekb52PmX9IgQl8gDgMhezZQooBa3YN3O7FHJyFITdHbstN+VPgFPJ6DgaiyT418AQ=="/>
@@ -42,40 +73,6 @@
             <sparkle:version>906</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[
-### Recording
-- If a phone call takes your Bluetooth headphones while you record, Unicorder stops trying
-  to grab them back every second. The Record page says they're in use elsewhere, and
-  Unicorder picks them up again as soon as the call ends. With the backup microphone on, it
-  covers the gap.
-
-### Meetings
-- Every meeting page now has a Calendar Event section. With no event it offers Link Calendar
-  Event, and unlinking no longer makes the section disappear.
-- Change Calendar Event, in the section's ••• menu, links a different event in one step.
-- Outlook calendars now show all of a busy day's events, not just the first 10.
-- With Apple Intelligence on macOS 26, each slide in the transcript says in one sentence what
-  it shows. Rest the pointer on it to read the whole sentence under the picture.
-
-### Playback
-- A new button beside the sound control picks what you hear: both sides together, you in one
-  ear and the others in the other, only you, or only the others.
-
-### Notes
-- Bold, italic and the other text styles now work on a selection over several lines: each
-  line gets its own markers.
-- A meeting's summary always opens ready to read, not in edit mode.
-
-### Graph
-- Show companies in the graph: one dot per company in people's Company field, joined to its
-  people. Turn it on in the graph's filter.
-
-### Updates and settings
-- Updates aren't checked or downloaded on a phone hotspot or in Low Data Mode. They wait for
-  your next ordinary network; Check for Updates still works anywhere.
-- The Settings window can be made as large as your screen.
-
-]]></description>
             <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder-0.1.0-906.dmg" length="130973771" type="application/octet-stream" sparkle:edSignature="WczRAeZRrXglBnTgyvKDzMGXpBhHv46szaItKW1zNWqAj1tlyHWmlIiGxtUxYKD6nG/tOWKEN8xZfHqQO76FDA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder906-892.delta" sparkle:deltaFrom="892" length="5955114" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hbNpJ2/yL1zPecJu/GXaup8mpPoOPaE8yoGyN2pX6C0rLwFKvW84gZxglPPaRX9WVqsL/5NTRajDCTljp5e1Cg=="/>
@@ -91,30 +88,6 @@
             <sparkle:version>892</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[
-### Recording
-- While you record, a strip at the top of the Record page shows whether everything is
-  working: your microphone, the other people in the call, saving, disk space, the live
-  transcript and video. Open it to see each one, with a fix where there is one.
-- If something goes wrong, the floating controls and the notch show it, and Unicorder sends a
-  notification when it is behind other windows. Turn the notification off in Settings →
-  Recording.
-- Mark a recording as Everyone's in the Room (File menu, or from the strip) so Unicorder
-  doesn't warn that no sound is coming from the call.
-- The floating controls stay on screen when Unicorder's own window is in front.
-
-### Transcription
-- Pick the languages spoken in a meeting while you record it, with the new Languages button
-  beside Keep on This Mac. The transcript after you stop uses them, so there is no need to
-  transcribe again.
-- Languages are now pills you click to choose, on a meeting, on the Record page and on a
-  project.
-
-### Meetings
-- Steps such as Vocabulary applied stay listed on the meeting page once they are done,
-  after a relaunch too.
-
-]]></description>
             <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder-0.1.0-892.dmg" length="130867986" type="application/octet-stream" sparkle:edSignature="pbFjlko7TnWmKhCwRpP8Z8gAY+uOKctgokxEnq48tNzy4nxZbnojrit8aq4ZYf5A5pJEvNTDLhB2n7p0KBYzCA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder892-871.delta" sparkle:deltaFrom="871" length="6066134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jmFCCZpszlSh8HUVnGRAlSKVpZ7M3QIcE7vfQWAUtzeP+zKngi8YWNZYBoHNyWt2wbUXkiuQ3bRt0QXVHg0DBg=="/>
@@ -129,49 +102,6 @@
             <sparkle:version>871</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[
-### Recording
-- If your microphone won't start because another app (Fathom, Teams, a call in Chrome) has
-  just opened it, the recording now goes ahead. Unicorder tries again, then your Mac's default
-  microphone, and if neither works it records the call without you and says so.
-- If your microphone goes quiet partway through a recording, Unicorder restarts it within a
-  few seconds instead of leaving a gap.
-- The microphone menus follow the order you set in Settings.
-- "System Default" now says which microphone it is, for example System Default (AirPods Pro).
-- In the menu bar, the microphone's name lines up with Video, and mute is a clear on/off
-  switch.
-
-### Transcription
-- Custom vocabulary no longer swaps people's names in for ordinary speech that sounds nothing
-  like them.
-- The transcript's speaker filter stays open while you tick and untick several speakers, and
-  each speaker has an Only button.
-- Claude Code, Codex and similar AI tools can now edit your transcripts safely, for example a
-  find and replace across a meeting. Settings → Storage → Save Skill gives them the
-  instructions. Lines they change show as edited and can be put back.
-
-### Meetings
-- A meeting's steps show Finding slides, and a summary waits for the slides without looking
-  stuck.
-- The steps match the transcript's own progress while vocabulary is applied, and they are
-  still there after Unicorder is reopened.
-- Name speakers and File the meeting tick themselves done when they are.
-- Every progress bar now has Cancel and the Unicorder loading animation.
-
-### People
-- Group the People list by project or tag.
-- Long names with many project and tag pills no longer wrap over several lines.
-- A person's page keeps their summary on one line and their project names whole.
-- Unlinked mentions show the right count and sit inside the Notes card.
-
-### Action Items
-- Lists with only completed items no longer leave an empty row under the title.
-
-### Pro trial
-- During the trial, the Pro window says you have every Pro feature and how many days are
-  left.
-
-]]></description>
             <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder-0.1.0-871.dmg" length="130724798" type="application/octet-stream" sparkle:edSignature="ubbIFdM4oMiTtsBuWe/8oNDdvBGOSD5SL23/vPststxMk5dfO4bCHgoiE74ytMhVJlNkxnBFg74aATDIKvlTAw=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder871-859.delta" sparkle:deltaFrom="859" length="5796722" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="z6m+ihzjCQDtykAU7KEPUuyzPc38VyjVzJfoDbMHewnMA5BtliarMsQ/1uKP9hpcn7H5UWmp0+6SLR2t9VnICA=="/>
@@ -185,25 +115,6 @@
             <sparkle:version>859</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[
-### Meetings
-- Join two or more meetings into one, or split a meeting in two at a point you choose. The
-  card shows each step and can be cancelled, and File → Undo puts the meetings back as they
-  were.
-- Audio and video stored only in iCloud Drive show a progress bar while they download.
-- Finished steps on a meeting's card stay above the one that is still running.
-- The filters above the meeting list stay on one line. When the list is narrow, the project
-  and unlinked filters show just their icons.
-
-### Projects
-- A project's page now sets its Apple Reminders list, Project Context and vocabulary, and
-  shows which calendar rules record into it.
-- Project pages open faster.
-
-### Look and feel
-- A new loading animation, made from the Unicorder logo, replaces the spinning wheels.
-
-]]></description>
             <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder-0.1.0-859.dmg" length="130579426" type="application/octet-stream" sparkle:edSignature="ssM4ylp4ai93Yr3kbvua1ED+YvnYud2UBS33VAlwLFIbT2kAcrkf45ZSrBwbRYnKxzm9jdrsY615I0pz0qiHDw=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder859-841.delta" sparkle:deltaFrom="841" length="7369254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0OKMOvwSfS8aqQbPL4Z+6C7FaOC0DSN0MKi/yT+eCYdaEpQZwXcvICUIoeoteNVlRzWWpXx5vSbJQKdwPCjdDQ=="/>
@@ -216,42 +127,6 @@
             <sparkle:version>841</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[
-### Search and Ask
-- Ask a question across all your meetings from search (the Ask button, or start with "?").
-  Answers cite the moments they come from, play from there, and can be saved as a note.
-- Your recent searches and questions show under the empty search field, and each Ask
-  conversation is saved as a Markdown file. Clear the history in Settings → Search by Meaning.
-
-### Recording
-- After you press Stop, the menu bar shows the meeting being saved, transcribed and
-  summarised, one step at a time.
-- Mute works while Unicorder is holding the start of a call, and stopping a muted recording
-  no longer leaves your Mac's microphones muted.
-- Pressing Record on a held call no longer holds up the recording for a moment.
-
-### Transcription
-- Transcribing shows its steps (Transcribe, Vocabulary, Speakers) with progress and time
-  left, now including speaker identification.
-- A model download is only mentioned when there is one.
-- Model downloads in Settings show Find, Download and Prepare, so a finished download that is
-  still getting ready no longer looks stuck.
-- Cloud transcription is only given the misheard spellings of this meeting's invitees.
-
-### Feedback
-- Send Feedback attaches the diagnostics by itself when Outlook is your mail app. With other
-  mail apps, the diagnostics file is shown in Finder, ready to drag in.
-
-### Fixes
-- Choosing This Is Me on your own page in People no longer crashes the app, and People opens
-  faster.
-- Choosing a storage folder in iCloud Drive no longer hangs the app for minutes.
-- Slides and summaries are saved in the right place when the meeting is renamed or moved to
-  the Bin while they are being made.
-- Meeting files are saved in a way a crash can't leave half-written.
-- Help → Privacy describes exactly what Unicorder does.
-
-]]></description>
             <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder-0.1.0-841.dmg" length="130033954" type="application/octet-stream" sparkle:edSignature="yO90hqBh7xo6GAjTNXUksM4sxQQLPm8C14U5GaHE0D9eIFfckLbclpSvhnz5nNt8Fao6gWlSCTDMPHIo08J3AA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder841-787.delta" sparkle:deltaFrom="787" length="7158102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dmrQbvElKpBHU0SZ7We53FLgyPGvdVKYH3/eE25cCmIN0wQBHaojaXhPnd1g0hnJxbUwCjgR7L7gn2QqbHduBQ=="/>
@@ -263,30 +138,6 @@
             <sparkle:version>787</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[
-### Installing
-- The installer window shows where to drag Unicorder, with an arrow to Applications.
-- Opened straight from the installer, Unicorder asks to be dragged to Applications first.
-- Once installed, Unicorder offers to eject the installer and move it to the Bin.
-
-### Transcription
-- When a transcription has to download its model first, the meeting page shows how far the
-  download has got, with the time left.
-- Cancelling a transcription stops at once, even while a model downloads in Settings.
-- Model downloads in Settings keep showing their progress when you come back to them, and can
-  be cancelled.
-- The live transcript starts as soon as its model finishes downloading, during the recording.
-
-### Summaries
-- Summaries with Apple Intelligence work on macOS 27: long meetings are split up again, and
-  ordinary meetings are refused far less often.
-
-### Look and feel
-- During the trial, Pro features are marked "Pro trial", with the days left in the tooltip.
-- Tidier spacing in the toolbar, around Settings in the sidebar and in the window for choosing
-  a storage folder.
-
-]]></description>
             <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder-0.1.0-787.dmg" length="129360148" type="application/octet-stream" sparkle:edSignature="OC6uBl1cEE6XBrMZEHpo8Uwpl2vcqKV4pHFjc6/tPtqIuEuU7FESAWBnTX70qIXpRGOofFyIiupEQXcFghIVCg=="/>
         </item>
     </channel>
