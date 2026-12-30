@@ -4,6 +4,34 @@
         <title>Unicorder</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Wed, 30 Dec 2026 11:58:38 +0200</pubDate>
+            <sparkle:version>946</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### Recording
+- Opening a second copy of Unicorder no longer takes over a recording that the first copy is
+  still making.
+- If a recording's audio can't be combined when you stop, Unicorder now tries again the next
+  time it opens. You can also press Combine Audio on the meeting.
+
+### Transcription
+- OpenAI cloud transcription stops working with Unicorder on 26 February 2027, because
+  OpenAI's newer models give no timestamps. Use Groq or your own server. Settings shows a
+  warning if this affects you.
+
+]]></description>
+            <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder-0.1.0-946.dmg" length="131237869" type="application/octet-stream" sparkle:edSignature="e9ss8e/d6609puvuP4f14wL90QRw510OB7cKhEHE4+L1ZDnSp1rsctj0jGYcEZh5Spzzto7feIx3wmas7QNbBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder946-938.delta" sparkle:deltaFrom="938" length="7051386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kx77gk10niA9NPXedDzJ5Evtcipp0q62D4E5+HDcrSigoiJyjZMmAEGuJIZExlVnLkrXRknA98j3f5HBYpObDg=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder946-914.delta" sparkle:deltaFrom="914" length="7589998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5k8SKfrMrq8zcULgiGFLZMnlHJ2R4+sM607ke4qJHuybAEa0O5XpBez21oZEL/JvphP1uYe9ZmjvskFzCFQ5Aw=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder946-906.delta" sparkle:deltaFrom="906" length="8044858" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="R41uiGaFBIlUG7SfLnFl7AGR3N/jncnwerpYKoRuRZWt21Z2JAWVRKaNjrJ8wDV/EI36SgdTqIJOI/YHBZIuDw=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder946-892.delta" sparkle:deltaFrom="892" length="8583242" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="J0qTJ9oI4jvCZ6ql3hCdPKpnd2yaDz79hucW9QZBe6y4v7RRKYHhm4lW7Z4s3sVMy+BAUF8YhvuDwRZQ3m2iDw=="/>
+                <enclosure url="https://github.com/DianGermishuizen/unicorder-releases/releases/download/updates/Unicorder946-871.delta" sparkle:deltaFrom="871" length="8972694" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WijNZF/ruyQQ0sosb/SSmgAYEPFCWsb9zkdjdqLQDDsAhaqVm0BDvUmUS0cPlvqZKqHbkv7GHmDprNFlH5OnDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Wed, 09 Dec 2026 16:37:16 +0200</pubDate>
             <sparkle:version>938</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
